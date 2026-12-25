@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Hậu Tút</string>
+    <string name="mode_screen">Trên màn hình</string>
+    <string name="mode_camera">Camera / Ảnh</string>
+    <string name="scan_hint">Đưa câu hỏi vào khung, chạm nút tròn để quét</string>
+    <string name="scanning_status">Gemini đang đọc và tìm đáp án…</string>
+    <string name="scan_button_desc">Quét câu hỏi trắc nghiệm</string>
+    <string name="pick_image_desc">Chọn ảnh hoặc ảnh chụp màn hình</string>
+    <string name="pick_image_label">Ảnh</string>
+    <string name="toggle_flash_desc">Bật hoặc tắt đèn flash</string>
+    <string name="history_button_desc">Lịch sử quét gần đây</string>
+    <string name="mark_mode_circle">Khoanh tròn</string>
+    <string name="mark_mode_check">Đánh dấu</string>
+    <string name="camera_permission_title">Sẵn sàng quét bài trắc nghiệm</string>
+    <string name="camera_permission_subtitle">Cấp quyền camera để quét trực tiếp đề thi trên giấy hoặc màn hình, hoặc chọn ảnh chụp màn hình có sẵn.</string>
+    <string name="grant_camera_button">Bật Camera quét ngay</string>
+    <string name="pick_screenshot_button">Chọn ảnh màn hình</string>
+    <string name="scan_again_button">Quét câu khác</string>
+    <string name="back_to_scanner_desc">Quay lại màn hình quét</string>
+    <string name="correct_answer_label">Đáp án đúng</string>
+    <string name="explanation_label">Giải thích nhanh</string>
+    <string name="no_question_found">Không nhận diện được câu hỏi trắc nghiệm rõ ràng trong ảnh. Hãy đưa camera gần hơn hoặc giữ chắc tay nhé.</string>
+    <string name="error_title">Chưa thể quét câu hỏi</string>
+    <string name="retry_button">Thử quét lại</string>
+    <string name="history_title">Đã quét trong phiên</string>
+    <string name="history_empty">Chưa có câu hỏi nào được quét. Chạm nút tròn để bắt đầu!</string>
+    <string name="close_desc">Đóng</string>
+    <string name="zoom_hint">Chụm để phóng to ảnh</string>
+    <string name="question_prefix">Câu</string>
+
+    <!-- On-screen floating scanner strings -->
+    <string name="screen_scan_title">Quét ngay trên màn hình máy</string>
+    <string name="screen_scan_subtitle">Chạm nút tròn bên dưới để bật nút quét nổi. Mở trình duyệt, PDF hoặc app làm bài thi rồi chạm nút tròn nổi để tự động khoanh đáp án đúng.</string>
+    <string name="screen_scan_active_title">Nút quét nổi đang hoạt động</string>
+    <string name="screen_scan_active_subtitle">Bạn có thể chuyển sang app làm bài tập bất kỳ và chạm nút tròn nổi trên màn hình để quét. Chạm lại nút bên dưới để tắt.</string>
+    <string name="screen_scan_start_hint">Chạm nút tròn để bật quét màn hình</string>
+    <string name="screen_scan_stop_hint">Đang bật • Chạm nút tròn để tắt</string>
+    <string name="overlay_permission_needed">Vui lòng bật quyền "Hiển thị trên ứng dụng khác" để nút quét tròn nổi hoạt động trên màn hình.</string>
+    <string name="screen_capture_denied">Bạn chưa cấp quyền chụp màn hình nên chưa thể quét trực tiếp.</string>
+    <string name="notification_channel_name">Quét màn hình Hậu Tút</string>
+    <string name="notification_title">Hậu Tút đang sẵn sàng</string>
+    <string name="notification_body">Chạm nút tròn nổi trên màn hình để quét câu hỏi trắc nghiệm.</string>
+    <string name="notification_stop_action">Tắt quét</string>
+
+    <!-- Customize scan button & mark opacity strings -->
+    <string name="customize_button_desc">Tùy chỉnh nút và độ mờ đậm</string>
+    <string name="customize_button_title">Tùy chỉnh giao diện quét</string>
+    <string name="button_size_label">Kích thước nút tìm đáp án</string>
+    <string name="button_opacity_label">Độ mờ đậm nút tìm kiếm</string>
+    <string name="size_small">Nhỏ</string>
+    <string name="size_medium">Vừa</string>
+    <string name="size_large">Lớn</string>
+    <string name="button_icon_label">Hình nút tìm kiếm</string>
+    <string name="icon_sparkle">Tia AI</string>
+    <string name="icon_search">Kính lúp</string>
+    <string name="icon_pencil">Bút</string>
+    <string name="icon_circle">Vòng tròn</string>
+    <string name="icon_dot">Chấm gọn</string>
+    <string name="icon_custom">Ảnh riêng</string>
+    <string name="choose_custom_image">Chọn ảnh từ máy</string>
+    <string name="reset_button_style">Mặc định</string>
+    <string name="mark_opacity_section_title">Độ mờ đậm đáp án</string>
+    <string name="circle_opacity_label">Độ đậm khoanh tròn</string>
+    <string name="check_opacity_label">Độ đậm đánh dấu</string>
+    <string name="opacity_faint">Mờ nhẹ</string>
+    <string name="opacity_medium">Vừa</string>
+    <string name="opacity_bold">Đậm rõ</string>
+    <string name="sample_option_a">A</string>
+    <string name="sample_option_b">B</string>
+    <string name="sample_circle_preview">Khoanh tròn mẫu</string>
+    <string name="sample_check_preview">Đánh dấu mẫu</string>
+
+    <!-- Voice command ("Đáp án", "Ngừng", "Đóng") strings -->
+    <string name="voice_command_label">Đáp án</string>
+    <string name="voice_command_desc">Bật hoặc tắt lệnh giọng nói Đáp án, Ngừng, Đóng</string>
+    <string name="voice_listening_badge">Nghe: \"Đáp án\" • \"Ngừng\" • \"Đóng\"</string>
+    <string name="voice_permission_denied">Cần cấp quyền micro để nhận lệnh giọng nói.</string>
+    <string name="voice_unavailable">Thiết bị chưa hỗ trợ nhận diện giọng nói ngoại tuyến hoặc hệ thống.</string>
+    <string name="notification_body_voice">Chạm nút hoặc nói \"Đáp án\", \"Ngừng\", \"Đóng\".</string>
+    <string name="notification_body_paused">Đang tạm ngừng quét • Nói \"Đáp án\" để quét tiếp.</string>
+    <string name="voice_paused_scan_toast">Đã tạm ngừng quét. Nói \"Đáp án\" để tiếp tục.</string>
+    <string name="voice_closing_app_toast">Đang đóng ứng dụng quét.</string>
+
+    <!-- Auto-tap correct answer strings -->
+    <string name="accessibility_service_label">Hậu Tút - Tự động tích đáp án</string>
+    <string name="accessibility_service_description">Cho phép Hậu Tút tự động chạm vào đáp án đúng, tự cuộn và tự xóa dấu khoanh tròn/đánh dấu khi bạn cuộn màn hình lên hoặc xuống.</string>
+    <string name="auto_tap_title">Tự động tích đáp án đúng</string>
+    <string name="auto_tap_subtitle_ready">Tự động chạm chọn đáp án đúng ngay trên màn hình sau khi quét.</string>
+    <string name="auto_tap_subtitle_needs_permission">Bật Trợ năng để ứng dụng tự chạm chọn đáp án đúng.</string>
+    <string name="auto_tap_active_badge">Tự tích đáp án</string>
+    <string name="auto_tap_dialog_title">Bật Trợ năng để tự tích đáp án</string>
+    <string name="auto_tap_dialog_body">Để Hậu Tút tự động tích vào đáp án đúng trên trình duyệt hoặc ứng dụng làm bài thi, hãy bật dịch vụ Trợ năng cho \"Hậu Tút - Tự động tích đáp án\" trong Cài đặt.</string>
+    <string name="auto_tap_open_settings">Mở Cài đặt Trợ năng</string>
+    <string name="auto_tap_later">Để sau</string>
+    <string name="auto_tap_permission_needed_toast">Hãy bật Trợ năng Hậu Tút trong Cài đặt để tự động tích đáp án.</string>
+
+    <!-- Background / Hide App strings -->
+    <string name="hide_app_desc">Ẩn ứng dụng và chạy ngầm</string>
+    <string name="stealth_mode_title">Ẩn ứng dụng / Chạy ngầm</string>
+    <string name="stealth_mode_subtitle">Ẩn khỏi Đa nhiệm, thu gọn chạy ngầm với thông báo kín đáo.</string>
+    <string name="hide_floating_btn_title">Ẩn nút quét nổi khi chạy ngầm</string>
+    <string name="hide_floating_btn_subtitle">Ẩn hoàn toàn nút tròn. Quét bằng giọng nói \"Đáp án\" hoặc nút Quét trên thông báo.</string>
+    <string name="stealth_active_badge">Ẩn Đa nhiệm</string>
+    <string name="minimize_now_button">Ẩn xuống chạy ngầm ngay</string>
+    <string name="stealth_minimized_toast">Đã ẩn Hậu Tút khỏi Đa nhiệm và chuyển sang chạy ngầm.</string>
+    <string name="notification_stealth_channel_name">Dịch vụ nền tối giản</string>
+    <string name="notification_stealth_title">Dịch vụ nền đang hoạt động</string>
+    <string name="notification_stealth_body">Chạm Quét hoặc nói \"Đáp án\", \"Ngừng\", \"Đóng\".</string>
+    <string name="notification_scan_action">Quét</string>
+    <string name="notification_hide_btn_action">Ẩn nút</string>
+    <string name="notification_show_btn_action">Hiện nút</string>
+
+    <!-- Auto-scroll & continuous scan strings -->
+    <string name="auto_scroll_title">Tự động cuộn &amp; quét liên tục</string>
+    <string name="auto_scroll_subtitle_ready">Chờ sau khi tích rồi tự vuốt và quét câu tiếp theo.</string>
+    <string name="auto_scroll_subtitle_needs_permission">Bật Trợ năng để tự vuốt, hoặc tắt vuốt để chỉ quét lặp lại.</string>
+    <string name="auto_scroll_swipe_title">Tự vuốt sang câu tiếp theo</string>
+    <string name="auto_scroll_swipe_subtitle">Tắt nếu ứng dụng bài thi tự chuyển câu sau khi tích.</string>
+    <string name="auto_scroll_wait_label">Thời gian chờ trước khi chuyển</string>
+    <string name="auto_scroll_distance_label">Độ dài vuốt màn hình</string>
+    <string name="auto_scroll_distance_short">Ngắn</string>
+    <string name="auto_scroll_distance_medium">Vừa</string>
+    <string name="auto_scroll_distance_long">Dài</string>
+    <string name="auto_scroll_active_badge">Tự cuộn</string>
+    <string name="auto_scroll_needs_a11y_toast">Hãy bật Trợ năng Hậu Tút để sử dụng tự động vuốt màn hình.</string>
+    <string name="auto_scroll_stopped_no_questions_toast">Không thấy thêm câu hỏi mới, đã tạm ngừng tự động quét.</string>
+    <string name="auto_scroll_dialog_title">Bật Trợ năng để tự động cuộn</string>
+    <string name="auto_scroll_dialog_body">Để Hậu Tút tự vuốt sang câu hỏi tiếp theo, hãy bật dịch vụ Trợ năng cho \"Hậu Tút - Tự động tích đáp án\" trong Cài đặt.</string>
+    <string name="notification_body_auto_scroll">Đang bật tự cuộn &amp; quét liên tục • Nói \"Ngừng\" để tạm dừng.</string>
+</resources>

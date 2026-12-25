@@ -1,0 +1,6 @@
+{
+  "name": "Hậu Tút",
+  "description": "Ứng dụng quét bài tập trắc nghiệm và tự động khoanh tròn đáp án đúng nhờ Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
